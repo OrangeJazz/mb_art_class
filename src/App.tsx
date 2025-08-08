@@ -1,35 +1,40 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import React from "react";
+import { Routes, Route } from "react-router-dom";
+import {
+  CoursePage,
+  MainPage,
+  NotFoundPage,
+  GalleryPage,
+  LoginPage,
+  ProfilePage,
+  StatPage,
+  TermPage,
+} from "./pages";
+import { Layout } from "./components";
+import { Provider } from "react-redux";
+import { setupStore } from "./store/store";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <Provider store={setupStore()}>
+      <Routes>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<MainPage />} />
+          <Route path="course" element={<CoursePage />} />
+          <Route path="profile" element={<ProfilePage />} />
+          <Route path="login" element={<LoginPage />} />
+          <Route path="stat" element={<StatPage />} />
+          <Route path="gallery/:name([1-9]\\d*)" element={<GalleryPage />} />
+          <Route path="gallery)" element={<GalleryPage />} />
+          <Route path="term/:number([1-9]|10)" element={<TermPage />} />
+          <Route path="term" element={<TermPage />} />
+          <Route path="gallery/*" element={<NotFoundPage />} />
+          <Route path="term/*" element={<NotFoundPage />} />
+          <Route path="*" element={<NotFoundPage />} />
+        </Route>
+      </Routes>
+    </Provider>
+  );
 }
 
-export default App
+export default App;
