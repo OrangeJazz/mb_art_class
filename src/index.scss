@@ -1,0 +1,111 @@
+/* @import "antd/dist/antd.css"; */
+@import "./styles/variables.scss";
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-style: normal;
+  line-height: 1;
+  font-weight: 400;
+  color: $dark-text;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+  width: fit-content;
+}
+
+#root {
+  color: $dark-text;
+  background-color: $background;
+  font-size: 1.6rem;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+main {
+  width: 100vw;
+  min-height: calc(90vh - 20rem);
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  background-color: $background;
+  background-image: url("/bcgr.png");
+  background-size: 80vw auto;
+  background-repeat: no-repeat;
+  background-position: center;
+  // object-fit: cover;
+}
+footer {
+  min-height: 20rem;
+  background-image: url("/bcgr_footer.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 80vw auto;
+  object-fit: cover;
+}
+
+h2 {
+  font-size: 6.4rem;
+  line-height: 100%;
+  font-weight: 700;
+  max-width: 80rem;
+  color: $dark-text;
+  text-align: center;
+  padding: 5rem 0;
+  align-self: center;
+}
+
+h3 {
+  font-size: 3.8rem;
+  line-height: 140%;
+  font-weight: 700;
+  max-width: 90rem;
+  color: $dark-text;
+  text-align: center;
+  margin: 3rem 0;
+  align-self: center;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+  outline: none;
+}
+
+.content-wrapper {
+  background-color: $background-transparent;
+  padding: 4rem 4rem;
+  border-radius: 1rem;
+  min-height: 10rem;
+  align-self: center;
+  width: 80%;
+  max-width: 114.4rem;
+}
+
+.text__orange {
+  color: $secondary-dark;
+}
+
+p {
+  text-align: center;
+  margin-top: 2rem;
+  line-height: 150%;
+}

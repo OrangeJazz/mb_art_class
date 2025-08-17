@@ -1,0 +1,17 @@
+@import "../../styles/variables.scss";
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  &__content {
+    display: flex;
+    font-size: 1.6rem;
+    gap: 5rem;
+    max-width: 38rem;
+    max-height: 20rem;
+    line-height: 150%;
+    text-align: center;
+    color: $light-text;
+  }
+}

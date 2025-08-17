@@ -1,0 +1,1160 @@
+[
+  {
+    "id": 1,
+    "number": 1,
+    "name": "Терм #1",
+    "info": "Перспектива. Фигура человека. Пропорции",
+    "term_control_number": 649,
+    "tasks": [
+      {
+        "task_num": 1,
+        "task_name": "Pen Control 1",
+        "task_guide": "https://docs.google.com/document/d/1yNPUGkYw8ui8LRF_MMUixko5y4lSI5AgIykBefjzXI0/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 14,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 2,
+        "task_name": "Цилиндроиды по фото",
+        "task_guide": "https://docs.google.com/document/d/1c4q3p8hJMAu581ZKM8trouIy74LK7_YZ9G3ndYdE0pQ/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 14,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 3,
+        "task_name": "Гестуры. 30 секунд",
+        "task_guide": "https://docs.google.com/document/d/1XTeNrd51eaPq0F7kayEpFgT_sqcH_JgkAzn-vUJ55kI/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 4,
+        "task_name": "Перспектива по фото",
+        "task_guide": "https://docs.google.com/document/d/1rOBsm5B9fcugbkYAr1Enu8btmoj4tB1ibnVRNnvuudU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 5,
+        "task_name": "Pen Control 2",
+        "task_guide": "https://docs.google.com/document/d/1yOWdByVoilX71IX9djERBa3KbEM5OUM2pESxDljgv3Q/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 14,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 6,
+        "task_name": "Пропорции",
+        "task_guide": "https://docs.google.com/document/d/1a8MBQawBBGo_xIsGzVrxylPHAqaCuAYlYbG_fLuZHbg/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 7,
+        "task_name": "Цилиндроиды",
+        "task_guide": "https://docs.google.com/document/d/1pwF5rp7lBQTv2GU5g1hv_Gh6Bki2VT5YXq2JKTuTTKo/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 8,
+        "task_name": "Персонажи 1",
+        "task_guide": "https://docs.google.com/document/d/1ZPjCOrN_FpGYxGH4VoEXjs6Nq557nqvbI_-u59XariI/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 9,
+        "task_name": "Гестуры. 1 минута",
+        "task_guide": "https://docs.google.com/document/d/1ayWtTns0hcJ79Lc8xcKzR_eLD30YjxEVYEOmVi4cikQ/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 10,
+        "task_name": "Кубы в перспективе",
+        "task_guide": "https://docs.google.com/document/d/16B3Z7M5FhnROYVwJSxisgZg8gY6cqYyGF147Z2Fv5IA/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 140,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 11,
+        "task_name": "Гестуры. 2 минуты",
+        "task_guide": "https://docs.google.com/document/d/1paCezZAl1fBxkdd7WAP-J_rtAfFEm_op-fFe3Azof5Y/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 12,
+        "task_name": "Фигуры по рефу",
+        "task_guide": "https://docs.google.com/document/d/1MnKR-ceI9A1OXtITqjjNE6PIOXuPW7RFiywu5dQtZKY/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 13,
+        "task_name": "Персонажи 2",
+        "task_guide": "https://docs.google.com/document/d/1Ko0X5-X1ScOyCYCsDu3newwGEE_nTptbblKglZvFbBo/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 14,
+        "task_name": "Вращение объёмов",
+        "task_guide": "https://docs.google.com/document/d/1FYRCqI6NCunqW4wg1rOVvdnoDhH3gCX1IWEDspfgvhg/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 15,
+        "task_name": "Гестуры. 5 минут",
+        "task_guide": "https://docs.google.com/document/d/15xZSdE1Hq75VyvOzSPZM0KaIXbja3WCAx1TCQLueljk/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 16,
+        "task_name": "Комната в перспективе",
+        "task_guide": "https://docs.google.com/document/d/1-yTjb9vkEjyng7QT0kB25Kbg2YRiUdm_50SzkLOT_AE/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 17,
+        "task_name": "Энвира 1",
+        "task_guide": "https://docs.google.com/document/d/120AGXeE5N5Vl8HX5UxNI9S7_V71CyIWi8DnLT_5vgZQ/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 6,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 18,
+        "task_name": "Гестуры. 2 минуты",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 19,
+        "task_name": "Угол здания",
+        "task_guide": "https://docs.google.com/document/d/1uDf0XSp0ta8t584ploUk2wjG6Nw_tyl1h35M0eTrR0A/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "number": 2,
+    "name": "Терм #2",
+    "info": "Анатомия лица. Перспектива",
+    "term_control_number": 1124,
+    "tasks": [
+      {
+        "task_num": 20,
+        "task_name": "Pen Control 3",
+        "task_guide": "https://docs.google.com/document/d/1pWukld8P5adV50i2dRpKboc32Be1Xf8XVfnst-ajPv0/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 21,
+        "task_name": "Автопортрет 1",
+        "task_guide": "https://docs.google.com/document/d/1QjONl3p1Gj50DoHc2WXuAKoicmNDMZjPh8KnfvU_ro0/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 22,
+        "task_name": "Объёмы в перспективе",
+        "task_guide": "https://docs.google.com/document/d/11RwhM16hEdREePhXPzf-P0mXTQdtQn2mLf9fTrGD9sY/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 140,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 23,
+        "task_name": "Гестуры. 2 минуты",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 24,
+        "task_name": "Сферы с направляющими",
+        "task_guide": "https://docs.google.com/document/d/1U5slmkrLjAJnqWLemtNklWfWTAck1vApYyUcN4d3T7o/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 140,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 25,
+        "task_name": "Построение головы по фото",
+        "task_guide": "https://docs.google.com/document/d/1YiW7ZLj3xPHcAYsojgz9NyPHIImlXYf60Y4By-snj2g/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 14,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 26,
+        "task_name": "Болванки головы",
+        "task_guide": "https://docs.google.com/document/d/14eyB2GXSIwVR7poT1YaLPsFHJrQwgPgdcvWnaflQMw4/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 140,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 27,
+        "task_name": "Гестуры. 10 минут",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 28,
+        "task_name": "Глаза",
+        "task_guide": "https://docs.google.com/document/d/1tB9bvIhbXcIyGTqkp05B4NIj6W83x-1lKt50qkO5vsc/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 20,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 29,
+        "task_name": "Губы",
+        "task_guide": "https://docs.google.com/document/d/1PLOf9ZZxZcqwAbD_lA_he0cG9al9JXTCRW3UKRqvELk/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 20,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 30,
+        "task_name": "Уши",
+        "task_guide": "https://docs.google.com/document/d/1VlehnvduPNIu9YxjMs9GHzMMI3uk-NBgoKasTgHELsQ/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 20,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 31,
+        "task_name": "Носы",
+        "task_guide": "https://docs.google.com/document/d/1kdPC85PXMxbfwj9zr6CNtVfly4plrUd7CWd6sFe5RCw/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 20,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 32,
+        "task_name": "Копия портрета персонажа",
+        "task_guide": "https://docs.google.com/document/d/15zqucz2d-GZXx_3MeMjhvUbUWbmVHfIZNUphPUVhBtg/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 33,
+        "task_name": "Портрет со светотенью",
+        "task_guide": "https://docs.google.com/document/d/1ecQzWwcu__pHgA1C2i-riv63227IGNMMRH1ZipQNSgA/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 2,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 34,
+        "task_name": "Портрет из воображения",
+        "task_guide": "https://docs.google.com/document/d/1xeVrrEy4wjy6i3cikXFb-x5Mk3rW40Vzbez-Ph8WYRI/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 35,
+        "task_name": "Шейпы 1",
+        "task_guide": "https://docs.google.com/document/d/1K2AyutR0fgEjKSjxXTdIK9FNBKMlWqcz05NP0vK1pIw/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 140,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 36,
+        "task_name": "Цилиндры и коробки в сложной перспективе",
+        "task_guide": "https://docs.google.com/document/d/1QeIQz67pTQ7c8TxG9SA6qTEk5M2Bw_d2Q02soPY3-sU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 37,
+        "task_name": "Портрет со светотенью из воображения",
+        "task_guide": "https://docs.google.com/document/d/10_RGzP9yDRP8xGn4PhCqyIQcoLj85sV7lG9BdhTBJSs/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 38,
+        "task_name": "Гестуры. 5 минут",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 39,
+        "task_name": "Ворота в перспективе",
+        "task_guide": "https://docs.google.com/document/d/1W4BNOg1bQiBIVtJ2BxbqfaxR4c6uESrjhpN5zj3f-kE/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 40,
+        "task_name": "Портрет по фото",
+        "task_guide": "https://docs.google.com/document/d/1an2zmAKTcVtfNp0vvAEEYJt8QzpztycCigIiYHy92bQ/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 41,
+        "task_name": "Гестуры. 1 минута",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 42,
+        "task_name": "Волосы",
+        "task_guide": "https://docs.google.com/document/d/1Fe1JD0s9PrlhL_KMbs9P00P18LqexP-GmShandvT5FE/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 43,
+        "task_name": "Перспективный человек",
+        "task_guide": "https://docs.google.com/document/d/1-1kcFmVCXMRFbPwE2eiltWaW_yTkdcZ3wtgFSVsCxsA/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 44,
+        "task_name": "Гестуры. 1-5 минут",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 45,
+        "task_name": "Автопортрет 2.0",
+        "task_guide": "https://docs.google.com/document/d/1g-I2xPWIGKX8kOrU8mfZo_K9FylTin3OEq3QNYGKtiI/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 46,
+        "task_name": "Портрет монстра",
+        "task_guide": "https://docs.google.com/document/d/1IvfljmRbW-KN7S6cW2zkrFWMWEzX-7-5yjjd4TIxhq0/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "number": 3,
+    "name": "Терм #3",
+    "info": "Анатомия туловища. Одежда. Складки",
+    "term_control_number": 394,
+    "tasks": [
+      {
+        "task_num": 47,
+        "task_name": "Одетая фигура 1",
+        "task_guide": "https://docs.google.com/document/d/1VjbuCUFCs2WjdgLf80MGcS8WtHtuBjccj-F3lQTVd_Q/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 48,
+        "task_name": "Шейпы 2",
+        "task_guide": "https://docs.google.com/document/d/1iN1FZDmRokH3wSov6MXbExnGsXfkG65KmP0wXMIGldU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 140,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 49,
+        "task_name": "Портрет по фото 2",
+        "task_guide": "https://docs.google.com/document/d/1nJS8MEpplFLy0-g_xe-qzvXipI0m7ocZmF2lU0Qhil8/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 50,
+        "task_name": "Гестуры. 2 минуты",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 140,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 51,
+        "task_name": "Энвира 2",
+        "task_guide": "https://docs.google.com/document/d/1T_YHIhUQjjGxT7GdQkuGEaVvkbaYz3Za8AR34IxrPa8/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 3,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 52,
+        "task_name": "Одеть голышей",
+        "task_guide": "https://docs.google.com/document/d/1BtWz1103jDMZE6AaI3EDSBFj3Zl9upIWVLvDyybPOV0/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 53,
+        "task_name": "Одетая фигура 2",
+        "task_guide": "https://docs.google.com/document/d/1w9eHrpxsUNUtv0EtX3DW5VS-7ggePyypRkptQwVG2YY/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 54,
+        "task_name": "Персонажи в одежде",
+        "task_guide": "https://docs.google.com/document/d/1FcuF4JPKRg_yEPF9a4-4NfQJPVJKKFzfXFsKAaYO_kI/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 55,
+        "task_name": "Одеть свои фигуры",
+        "task_guide": "https://docs.google.com/document/d/1UVhRbNAj7D0TXHNxVBMT5mKM0L93LFBnb8WAaccPHYA/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 56,
+        "task_name": "Торс качков",
+        "task_guide": "https://docs.google.com/document/d/12lJBGC9gS4WqJ4O6xrr9JgYLv4xbbASUKuyxdTXYZ8c/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 14,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 57,
+        "task_name": "Спина качков",
+        "task_guide": "https://docs.google.com/document/d/1RTqiRYgQwhsfX2x0CvuU6KSwl3XYx1rFoykTg8Kpok4/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 14,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 58,
+        "task_name": "Торс дрищиков",
+        "task_guide": "https://docs.google.com/document/d/1ns5e2I1_YhLb-FvjoWl70HfodUA7_ymBTCFIYBeoaB4/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 14,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 59,
+        "task_name": "Спина дрищиков",
+        "task_guide": "https://docs.google.com/document/d/1ezS9f_NN_6aMOuzYjTQEW-hGPTkZp2vPuDCWNFJUB7A/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 14,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 60,
+        "task_name": "Бюст персонажа из воображения",
+        "task_guide": "https://docs.google.com/document/d/1BoVFh5NxbpM5WEs05N1CfIaJPz-quug5-T5d7_ZhPLA/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 61,
+        "task_name": "Портрет из воображения 2",
+        "task_guide": "https://docs.google.com/document/d/124MTAAFjCEPZBMxQnMplcNQNdIcHbQxyDy0yp3NPKkg/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 62,
+        "task_name": "Мышцы поверх скелета",
+        "task_guide": "https://docs.google.com/document/d/1CpaGm7_dO4GG8TiiDVDrvDSQHZ3LH8wrNbsaH0IpxxM/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 63,
+        "task_name": "Копия одетого персонажа",
+        "task_guide": "https://docs.google.com/document/d/1seMvWBbvVkPjbap8zsuO3GarFrsNvkatxsoC1l2ZRik/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 64,
+        "task_name": "Автопортрет в полный рост",
+        "task_guide": "https://docs.google.com/document/d/1zzC4J0CDxavDCb2CiKu9AEgK5OREJdj9gaN1qoGg_Wc/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 65,
+        "task_name": "Модель бочки. ZBrush",
+        "task_guide": "https://docs.google.com/document/d/1j1a3S0hFeL3VuuZp3za3953f-JTl_Mws79fR3CsFKnc/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": false
+      },
+      {
+        "task_num": 66,
+        "task_name": "Бюст персонажа. ZBrush",
+        "task_guide": "https://docs.google.com/document/d/1u6cmWbcY-J9o5NGbUB5Zfc_mmp3NP71ijgExAx0iP-k/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": false
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "number": 4,
+    "name": "Терм #4",
+    "info": "Анатомия конечностей. Цвет и свет",
+    "term_control_number": 233,
+    "tasks": [
+      {
+        "task_num": 67,
+        "task_name": "Цветовые схемы персонажа",
+        "task_guide": "https://docs.google.com/document/d/1HzOp3UPBpg35pORThF7LYxVfbdWkMnaMaJ9LeJLDMZQ/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 68,
+        "task_name": "Построение тени",
+        "task_guide": "https://docs.google.com/document/d/1VpyKIjhc_EERPUXJhzqcES4yIMN_W6NJF1eWBU6vuoE/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 69,
+        "task_name": "Гестуры. 5 минут",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 70,
+        "task_name": "Персонажи в цвете",
+        "task_guide": "https://docs.google.com/document/d/19o5dg-hvRnOjv5BGEKznQk2uVm-jLsxAuvuSQx0jsa8/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 71,
+        "task_name": "Мышцы торса и рук",
+        "task_guide": "https://docs.google.com/document/d/1kGPXNpHMZZgFQw00tBTwYPu-q5f8bmL-RZtwS1VCH9A/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 14,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 72,
+        "task_name": "Шейпы. Шейдинг и цвет",
+        "task_guide": "https://docs.google.com/document/d/1_vL22nXbakSMYaz_nufCK5bur5OXgBiJwhhAKKRtdUs/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 14,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 73,
+        "task_name": "Стилизованный торс",
+        "task_guide": "https://docs.google.com/document/d/1q88hv_7vazfL9zyjtbL3OcKCAPExHUl_fRcB8LmotDs/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 74,
+        "task_name": "Копия рук",
+        "task_guide": "https://docs.google.com/document/d/1X0RIjPRcinSRF7AGIYbFfcBJhI6cHLqPlqFrYogtY9o/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 20,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 75,
+        "task_name": "Торс и руки на скелете",
+        "task_guide": "https://docs.google.com/document/d/1GANrYH4X9CeHXG7UIHt6nVB3yngsNVGYvE11TUESna8/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 76,
+        "task_name": "Мышцы ног",
+        "task_guide": "https://docs.google.com/document/d/1E0zNq7xPmRVRq_8YGS6lg0A2D3SVQnLePOkgi1H9nBY/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 14,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 77,
+        "task_name": "Энвира в цвете",
+        "task_guide": "https://docs.google.com/document/d/145WzTxFn3UNizgf9L3ouRyU059umrDbO1y13zgvhIjA/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 3,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 78,
+        "task_name": "Копия стоп",
+        "task_guide": "https://docs.google.com/document/d/1r5S-a8XRYBAW12b6Ule72IvxWeOkVDsvjQOVCuTqs3Y/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 20,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 79,
+        "task_name": "Мышцы ног на скелете",
+        "task_guide": "https://docs.google.com/document/d/1VBaye78SP_Jy5JIt_4Sx7ZXSxSQSKrr2cFwJrIJBS9M/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 80,
+        "task_name": "Головы для скелетов",
+        "task_guide": "https://docs.google.com/document/d/14gK-7HDzBgCGd6pXqIUm90N9JEvjMKDodrM4-0Gpe6A/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 81,
+        "task_name": "Стилизованные ноги",
+        "task_guide": "https://docs.google.com/document/d/1l7saGzNv_UILR6WK-Vm_SoinWsQjxICLT89SvX81ADw/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 82,
+        "task_name": "Персонажи 3",
+        "task_guide": "https://docs.google.com/document/d/18n9HDIyWnXy9KkMO2r4DE6yURV6yAVxD0zNJfANLa8Q/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 83,
+        "task_name": "Мясной человек",
+        "task_guide": "https://docs.google.com/document/d/1S0kl3P9d_oPkS1YM_rLuBoaQ-2NgSImHRGw2E8y8ghQ/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 84,
+        "task_name": "Стилизованная анатомия",
+        "task_guide": "https://docs.google.com/document/d/1miaKAJC4SZv9ZmtfQgXkfbNH30OirbkN99vRuJGc0Xw/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 85,
+        "task_name": "Полнорост со стилизацией",
+        "task_guide": "https://docs.google.com/document/d/1fjMgLlC2DUkRJCdmCwIJ5YJaEtrce2d8Uvr0nX13eQw/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "number": 5,
+    "name": "Терм #5",
+    "info": "Животные. Дизайн персонажа",
+    "term_control_number": 266,
+    "tasks": [
+      {
+        "task_num": 86,
+        "task_name": "Концепт персонажа в цвете",
+        "task_guide": "https://docs.google.com/document/d/12cDVA-mjwn0is6Hhw070VXw6E_tsOtiACh-oIhh3aGI/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 87,
+        "task_name": "Гестуры. 2 минуты",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 140,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 88,
+        "task_name": "Мышцы животных на фото",
+        "task_guide": "https://docs.google.com/document/d/1Tvy3xKo7zfgG25kyyQZbO0k_io002CNBHHJUm6UNRTo/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 89,
+        "task_name": "Четвероногие животные 1",
+        "task_guide": "https://docs.google.com/document/d/1WRjo4Y6iDrX6zYRn4tayQetrr90bRu1tD2PUuqWHlns/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 90,
+        "task_name": "Копии животных/химер",
+        "task_guide": "https://docs.google.com/document/d/1UasCLTXdk_KLm7qIyfEOFnJ8sdDCogPUDfBe9fLqTYU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 91,
+        "task_name": "Рыбы, рептилии, птицы",
+        "task_guide": "https://docs.google.com/document/d/1GzvExjmgtXk08BikXNOxsuRggAcNUNjKvkB-QAMXpOg/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 92,
+        "task_name": "Гибриды",
+        "task_guide": "https://docs.google.com/document/d/1b-uMEpn5f07at0qFmBM_5OC5ykeDkyXoHJgy3LhhyA0/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 93,
+        "task_name": "Фантастическое существо",
+        "task_guide": "https://docs.google.com/document/d/1jP8LadptnJUcP2JB-1uvA6OJkJ_uT5VTpmxyhQaRhYU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 8,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 94,
+        "task_name": "Четвероногие животные 2",
+        "task_guide": "https://docs.google.com/document/d/1HEY2SxcDyrW4C0jkomeFJaSo4zHKfs1B-uPm5eWn6bE/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 95,
+        "task_name": "Гестуры. 5 минут",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 96,
+        "task_name": "Гибрид человека и животного",
+        "task_guide": "https://docs.google.com/document/d/12Ho-21UMc5-xKYOfdcc-jXC6YdDKBpBeN0N_PtolasU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 98,
+        "task_name": "Рука, нога, голова. ZBrush",
+        "task_guide": "https://docs.google.com/document/d/1JBTMytEqNNGLKdhNfOHGqgWB0R64khFEXJBHwZIeZ0o/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 3,
+        "task_necessarily": false
+      },
+      {
+        "task_num": 99,
+        "task_name": "Скульпт фигуры. ZBrush",
+        "task_guide": "https://docs.google.com/document/d/19Y0YtXZopy4HnP9vFYtY9YRtkTOWxGsHKYj0YTGGB1E/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": false
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "number": 6,
+    "name": "Терм #6",
+    "info": "Mecha. Композиция",
+    "term_control_number": 237,
+    "tasks": [
+      {
+        "task_num": 100,
+        "task_name": "Шейпы 3",
+        "task_guide": "https://docs.google.com/document/d/1r0j1eox39IRo6a0jCPTPOYtcUVYqHvTK1wx_TYCZBfI/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 101,
+        "task_name": "Освещенная сцена",
+        "task_guide": "https://docs.google.com/document/d/11rZZSxSWGKOQNouGibHRYyTHvoxyf0hmrGTZA4eFv64/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 102,
+        "task_name": "Киберпанк персонаж",
+        "task_guide": "https://docs.google.com/document/d/1yN-d7uTLNim9pVDUrBbioEWdpOwWQzZ9dBrm8k8McEk/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 103,
+        "task_name": "Гестуры. 2 минуты",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 140,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 104,
+        "task_name": "Иконки",
+        "task_guide": "https://docs.google.com/document/d/1KviSfnaMUEc1ZLYvOID4wjimdQXYrLc8bguh00kfv3E/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 7,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 105,
+        "task_name": "Mecha",
+        "task_guide": "https://docs.google.com/document/d/167K0u_qpAcsF12FdwuO8IYbXX6BihcMX-B41PT8NKEU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 106,
+        "task_name": "Гестуры. 5 минут",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 107,
+        "task_name": "Mecha из воображения 1",
+        "task_guide": "https://docs.google.com/document/d/12aRAhRADgaDBtLU7mDG0rzP16-iZXR51nplqGLuObLw/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 2,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 108,
+        "task_name": "Гибрид mecha-животного",
+        "task_guide": "https://docs.google.com/document/d/1d7N2XnGF0jr3bHJmpCOMn3WzZFmp7_z9DoNWdNEGDUc/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 109,
+        "task_name": "Естественное освещение",
+        "task_guide": "https://docs.google.com/document/d/1J20oUOicilLb0hFpsFV8_pXYdJ8mdQ5ca76_amUMHvY/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 110,
+        "task_name": "Mecha из воображения 2",
+        "task_guide": "https://docs.google.com/document/d/1HMwOzjltniykH8_F59JF2-G_A42IrpBTDYncUR2JXQ0/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 111,
+        "task_name": "Улучшение рисунка",
+        "task_guide": "https://docs.google.com/document/d/1CABLjrH8eLwc8lWuMQWbOsgVxbDBXjAQzaZibj4RZWo/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": false
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "number": 7,
+    "name": "Терм #7",
+    "info": "Текстуры. Сторителлинг",
+    "term_control_number": 163,
+    "tasks": [
+      {
+        "task_num": 112,
+        "task_name": "Персонажи 4",
+        "task_guide": "https://docs.google.com/document/d/1MTnK-IqfRr5665HB7x7i25n_7WuzaCHq9KJxU1sK-f0/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 113,
+        "task_name": "Энвира 3",
+        "task_guide": "https://docs.google.com/document/d/1F3zaX-ZM9XBw3Vqnm51HD8MX9pKjuIGknL4g7juxlMo/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 2,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 114,
+        "task_name": "Гестуры",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 140,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 115,
+        "task_name": "Текстуры",
+        "task_guide": "https://docs.google.com/document/d/1p2F5RPmRwxMWYYy2boFhexQ3_MBl3p71R8k9wsr-GV4/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 116,
+        "task_name": "Персонаж в доспехе",
+        "task_guide": "https://docs.google.com/document/d/1qOr5JkDGBDnBT1e43NY_oKZsPuUk_0_fnLXDLRjJuxs/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 117,
+        "task_name": "Второстепенные персонажи",
+        "task_guide": "https://docs.google.com/document/d/1LxUj-1hWy3vD6E-AWLSe8a3jmXrUTIxmERpKafBLLXs/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 3,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 118,
+        "task_name": "Главные персонажи",
+        "task_guide": "https://docs.google.com/document/d/1fYNmpvhJF_U9iKjcd6aE1ncTFkbeILtIyt4nVxlFGO4/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 2,
+        "task_necessarily": true
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "number": 8,
+    "name": "Терм #8",
+    "info": "Пропсы. Окружение",
+    "term_control_number": 104,
+    "tasks": [
+      {
+        "task_num": 119,
+        "task_name": "Пропсы. Копия",
+        "task_guide": "https://docs.google.com/document/d/1akPd7gKscM7XbzS-kyJRhILoQeiSDKK4Hon8wYfIsXY/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 120,
+        "task_name": "Пропсы",
+        "task_guide": "https://docs.google.com/document/d/1Ll59MX5Mkf4cr-QMULBZKDIggy4vY5NkLw4_6G-uH6g/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 121,
+        "task_name": "Энвира 4",
+        "task_guide": "https://docs.google.com/document/d/16ys041sVncrCHaa0M-_Lt-VWEm6ftS-TClS346dqjuQ/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 5,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 122,
+        "task_name": "Энвира из воображения",
+        "task_guide": "https://docs.google.com/document/d/11-Us6siG-xjNxXRSXWOgxFboeYqRlxZz4W__95juZS4/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 2,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 123,
+        "task_name": "Гестуры",
+        "task_guide": "https://docs.google.com/document/d/1L0TjYR_Ih45DotpFLoavtAyTnI-KM2aQO2u20NRMxNU/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 70,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 124,
+        "task_name": "Фантастическое существо с энвирой",
+        "task_guide": "https://docs.google.com/document/d/1E0G6oUpTIgpRyIqhv42Rz98XwuLaewZ3CJf-ZXOL_hQ/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 125,
+        "task_name": "Портрет главного героя",
+        "task_guide": "https://docs.google.com/document/d/1Ns0la1LsT1fgHjKkZkNFKl9wDw8BCEypj6pyeMKdE5g/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 126,
+        "task_name": "Портреты второстепенных персонажей",
+        "task_guide": "https://docs.google.com/document/d/1763q1v0_VuELddcfUKZ0t5GBADsgHmW1zMAxyX5M-fE/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 10,
+        "task_necessarily": true
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "number": 9,
+    "name": "Терм #9",
+    "info": "Фотобаш. Дизайн. Логотипы",
+    "term_control_number": 8,
+    "tasks": [
+      {
+        "task_num": 127,
+        "task_name": "Концепт энвиры",
+        "task_guide": "https://docs.google.com/document/d/1APCVZMCLR4SXq4yR8cSkb1tj_68LHti2nDTkV2fTE1k/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 3,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 128,
+        "task_name": "Matte painting",
+        "task_guide": "https://docs.google.com/document/d/1sV_2GbAOvk_CErk73nTb2ahVQxOqrHUnGLRt_l7Tozg/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 129,
+        "task_name": "Логотип",
+        "task_guide": "https://docs.google.com/document/d/1e7rMzJ1UW1InRGpNLtEgBD5xx2sXGNG7niRehBl-TYg/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 130,
+        "task_name": "Постер/обложка",
+        "task_guide": "https://docs.google.com/document/d/1Rf3efONzotPDcvbsclUjf3uB6zhtVuTNLOD2AU5ngU8/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 131,
+        "task_name": "Подача рисунка",
+        "task_guide": "https://docs.google.com/document/d/1z3Zz0kX0QSxDcDtLmmEEVYEHz8nIsY-RkKIVGCB4Mqo/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      },
+      {
+        "task_num": 132,
+        "task_name": "Автопортрет 3.0",
+        "task_guide": "https://docs.google.com/document/d/1adjoRyhOmkld9dh-DoQ-Navx05NZdONVUFiMlvkA9Eg/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "number": 10,
+    "name": "Терм #10",
+    "info": "Дипломная работа",
+    "term_control_number": 1,
+    "tasks": [
+      {
+        "task_num": 133,
+        "task_name": "Дипломная работа",
+        "task_guide": "https://docs.google.com/document/d/1ZL8EtmvjKjFnMGckKdH4f_2k4_OuBnCR-VbaaQTBlxE/edit?tab=t.0",
+        "task_additional": [],
+        "task_control_number": 1,
+        "task_necessarily": true
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "number": 100,
+    "name": "Чат",
+    "info": "Общение лысеющего сообщества"
+  },
+  {
+    "id": 12,
+    "number": 100,
+    "name": "Галерея",
+    "info": "Фидбек по работам в комментариях"
+  }
+]

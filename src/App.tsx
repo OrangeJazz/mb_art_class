@@ -25,7 +25,7 @@ function App() {
           <Route path="login" element={<LoginPage />} />
           <Route path="stat" element={<StatPage />} />
           <Route path="gallery/:name([1-9]\\d*)" element={<GalleryPage />} />
-          <Route path="gallery)" element={<GalleryPage />} />
+          <Route path="gallery" element={<GalleryPage />} />
           <Route path="term/:number([1-9]|10)" element={<TermPage />} />
           <Route path="term" element={<TermPage />} />
           <Route path="gallery/*" element={<NotFoundPage />} />

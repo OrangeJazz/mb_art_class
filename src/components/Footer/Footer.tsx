@@ -1,10 +1,12 @@
 import React from "react";
-import "./Footer.css";
+import styles from "./Footer.module.scss";
 
 const Footer = () => {
   return (
-    <footer className="footer">
-      <div className="footer__content">FOOTER</div>
+    <footer className={styles["footer"]}>
+      <div className={styles["footer__content"]}>
+        Программа обучения цифровому рисунку по курсу ART School by Marc Brunet
+      </div>
     </footer>
   );
 };

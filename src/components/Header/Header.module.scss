@@ -1,0 +1,45 @@
+@import "../../styles/variables.scss";
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 10vh;
+  background-color: $background;
+
+  &__menu {
+    display: flex;
+    max-width: 114.4rem;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__menu_main {
+    display: flex;
+    gap: 5rem;
+    font-size: 1.6rem;
+  }
+
+  &__link {
+    color: #121213;
+    text-decoration: none;
+    font-weight: 700;
+    &:hover,
+    &:active {
+      color: $primary-dark;
+    }
+  }
+
+  &__logo {
+    height: 7.5rem;
+    align-self: start;
+  }
+  &__profile {
+    height: 6.5rem;
+    align-self: end;
+  }
+}
+
+.active-link {
+  color: $primary-dark;
+}
